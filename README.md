@@ -7,19 +7,13 @@
 <table>
   <tr>
     <td align="center" width="24%">
-      <sub><b>VISITOR SESSION</b></sub><br><br>
-      <sub>ACCESS&nbsp; / &nbsp;PUBLIC</sub><br>
-      <sub>PERMISSIONS&nbsp; / &nbsp;READ-ONLY</sub><br>
-      <sub>PROFILE&nbsp; / &nbsp;LOUCREATOR</sub>
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=11&duration=2200&pause=700&color=FF3333&center=true&vCenter=true&width=210&height=110&lines=VISITOR+SESSION;ACCESS+%2F+PUBLIC;PERMISSIONS+%2F+READ-ONLY;PROFILE+%2F+LOUCREATOR" alt="Red Visitor Session Animation" />
     </td>
     <td align="center" width="52%">
       <img src="https://media.giphy.com/media/3og0ILLVvPp8d64Jd6/giphy.gif" width="320" alt="Matrix Hacker GIF" />
     </td>
     <td align="center" width="24%">
-      <sub><b>SYSTEM STATUS</b></sub><br><br>
-      <sub>CORE&nbsp; / &nbsp;ONLINE</sub><br>
-      <sub>NETWORK&nbsp; / &nbsp;CONNECTED</sub><br>
-      <sub>SECURITY&nbsp; / &nbsp;ACTIVE</sub>
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=11&duration=2200&pause=700&color=FF3333&center=true&vCenter=true&width=210&height=110&lines=SYSTEM+STATUS;CORE+%2F+ONLINE;NETWORK+%2F+CONNECTED;SECURITY+%2F+ACTIVE" alt="Red System Status Animation" />
     </td>
   </tr>
 </table>
