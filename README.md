@@ -6,14 +6,14 @@
 
 <table>
   <tr>
-    <td align="center" width="24%">
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=11&duration=2800&pause=1000&color=FF3333&center=true&vCenter=true&width=210&height=110&lines=VISITOR+SESSION;ACCESS+%2F+PUBLIC;PERMISSIONS+%2F+READ-ONLY;PROFILE+%2F+LOUCREATOR" alt="Red Visitor Session Animation" />
+    <td align="center" width="26%">
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=13&duration=2800&pause=1000&color=FF3333&center=true&vCenter=true&width=230&height=120&lines=VISITOR+SESSION;ACCESS+%2F+PUBLIC;PERMISSIONS+%2F+READ-ONLY;PROFILE+%2F+LOUCREATOR" alt="Red Visitor Session Animation" />
     </td>
-    <td align="center" width="52%">
+    <td align="center" width="48%">
       <img src="https://media.giphy.com/media/3og0ILLVvPp8d64Jd6/giphy.gif" width="320" alt="Matrix Hacker GIF" />
     </td>
-    <td align="center" width="24%">
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=11&duration=2800&pause=1000&color=FF3333&center=true&vCenter=true&width=210&height=110&lines=SYSTEM+STATUS;CORE+%2F+ONLINE;NETWORK+%2F+CONNECTED;SECURITY+%2F+ACTIVE" alt="Red System Status Animation" />
+    <td align="center" width="26%">
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=13&duration=2800&pause=1000&color=FF3333&center=true&vCenter=true&width=230&height=120&lines=SYSTEM+STATUS;CORE+%2F+ONLINE;NETWORK+%2F+CONNECTED;SECURITY+%2F+ACTIVE" alt="Red System Status Animation" />
     </td>
   </tr>
 </table>
@@ -26,6 +26,6 @@
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=12&duration=3000&pause=1000&color=FF3333&center=true&vCenter=true&width=420&lines=SYSTEM+OWNER%3A+LOUCREATOR;STATUS%3A+ONLINE" alt="Red System Owner Animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=14&duration=3000&pause=1000&color=FF3333&center=true&vCenter=true&width=480&lines=SYSTEM+OWNER%3A+LOUCREATOR;STATUS%3A+ONLINE" alt="Red System Owner Animation" />
 
 </div>
