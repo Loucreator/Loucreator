@@ -6,22 +6,20 @@
 
 <table>
   <tr>
-    <td align="center" width="25%">
-      <sub><b>[ VISITOR SCAN ]</b></sub><br><br>
-      <sub>WHO ARE YOU?</sub><br>
-      <sub>WHAT DO YOU WANT?</sub><br>
-      <sub>I SEE YOU...</sub><br>
-      <sub>IDENTITY: UNKNOWN</sub>
+    <td align="center" width="24%">
+      <sub><b>VISITOR SESSION</b></sub><br><br>
+      <sub>ACCESS&nbsp; / &nbsp;PUBLIC</sub><br>
+      <sub>PERMISSIONS&nbsp; / &nbsp;READ-ONLY</sub><br>
+      <sub>PROFILE&nbsp; / &nbsp;LOUCREATOR</sub>
     </td>
-    <td align="center" width="50%">
+    <td align="center" width="52%">
       <img src="https://media.giphy.com/media/3og0ILLVvPp8d64Jd6/giphy.gif" width="320" alt="Matrix Hacker GIF" />
     </td>
-    <td align="center" width="25%">
-      <sub><b>[ SECURITY ALERT ]</b></sub><br><br>
-      <sub>SCANNING VISITOR...</sub><br>
-      <sub>TRACKING SESSION...</sub><br>
-      <sub>ACCESS MONITORED</sub><br>
-      <sub>JUST KIDDING ;)</sub>
+    <td align="center" width="24%">
+      <sub><b>SYSTEM STATUS</b></sub><br><br>
+      <sub>CORE&nbsp; / &nbsp;ONLINE</sub><br>
+      <sub>NETWORK&nbsp; / &nbsp;CONNECTED</sub><br>
+      <sub>SECURITY&nbsp; / &nbsp;ACTIVE</sub>
     </td>
   </tr>
 </table>
